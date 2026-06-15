@@ -1,0 +1,17 @@
+/* Globle Variables */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Variables */
+:root {
+  --font-base: "Roboto", sans-serif;
+  --font-secondary: "Playfair Display", serif;
+  --c-primaryRed: hsl(4, 100%, 67%);
+  --c-neutralBlue800: hsl(234, 29%, 20%);
+  --c-neutralBlue700: hsl(235, 18%, 26%);
+  --c-neutralGrey: hsl(0, 0%, 58%);
+  --c-White: hsl(0, 0%, 100%);
+}
